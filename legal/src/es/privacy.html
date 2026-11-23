@@ -13,10 +13,16 @@
 <tr><td>Nombre y foto de perfil (opcional)</td><td>Mostrarlos en tu perfil</td><td>Base de datos y almacenamiento privado (Supabase); solo tu cuenta puede ver tu foto</td></tr>
 <tr><td>Favoritos, calificaciones, cócteles preparados, Mi barra e historial de búsqueda</td><td>Guardar tu actividad y personalizar tus resultados</td><td>Base de datos, privada por cuenta</td></tr>
 <tr><td>Preferencias: idioma, apariencia y notificaciones</td><td>Respetar cómo quieres usar la app</td><td>Base de datos y tu teléfono</td></tr>
+<tr><td>Confirmación de que tienes la edad legal para beber</td><td>Mostrar la verificación de edad una sola vez</td><td>Solo en tu teléfono</td></tr>
+<tr><td>Reportes de recetas: la receta, el motivo que elegiste y los detalles que escribas (opcional)</td><td>Revisar recetas que puedan ser ofensivas, peligrosas o incorrectas, y ocultarlas mientras las revisamos</td><td>Base de datos, vinculados a tu cuenta. Solo los administradores de Mixly pueden leer los reportes</td></tr>
 <tr><td>Identificador de instalación de Firebase, plataforma e idioma</td><td>Enviarte la notificación de las recetas de la semana, si la activas</td><td>Base de datos de Mixly y Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>Contadores de uso de IA y eventos de seguridad (fecha, tipo y resultado)</td><td>Aplicar los límites diarios de búsqueda con IA y proteger tu cuenta contra abusos</td><td>Base de datos. Se borran solos: los contadores a los 90 días y los eventos de seguridad a los 180 días</td></tr>
+<tr><td>Diagnóstico de fallos: modelo del dispositivo, versión de Android, versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
 </table></div>
-<p>No usamos publicidad, analítica de uso, informes de fallos ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones) e Inicio de sesión con Google (solo si lo eliges).</p>
+<p>No usamos publicidad, analítica de uso ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones), Firebase Crashlytics (diagnóstico de fallos) e Inicio de sesión con Google (solo si lo eliges).</p>
+
+<h2>Diagnóstico de fallos</h2>
+<p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión de Android, la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
 
 <h2>Búsqueda con IA</h2>
 <p>Cuando buscas un cóctel, primero buscamos en el catálogo de Mixly. Si no hay suficientes resultados, nuestro servidor envía a <strong>Google Gemini</strong> solo tus criterios de búsqueda: ingredientes, licores, utensilios, sabores e idioma. <strong>No se envían tu nombre, tu correo, tu foto ni tu ubicación.</strong> Las recetas que genera la IA se revisan automáticamente y pueden agregarse al catálogo público de Mixly sin ningún dato tuyo. Las recetas de la IA son sugerencias y pueden tener errores.</p>
@@ -26,6 +32,7 @@
 <li><strong>Supabase</strong>: base de datos, inicio de sesión y almacenamiento de fotos de perfil (encargado).</li>
 <li><strong>Google (Gemini API)</strong>: solo los criterios de una búsqueda, para generar recetas.</li>
 <li><strong>Google (Firebase Cloud Messaging)</strong>: entrega de notificaciones, si las activas.</li>
+<li><strong>Google (Firebase Crashlytics)</strong>: reportes de fallos y errores, sin tus datos personales.</li>
 <li><strong>Google (Inicio de sesión con Google)</strong>: solo si lo eliges.</li>
 <li><strong>Google (Gmail)</strong>: envía los correos de confirmación, recuperación de contraseña y avisos de seguridad de tu cuenta.</li>
 </ul>
