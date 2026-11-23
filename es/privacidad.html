@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Aviso de privacidad · Mixly</title>
+<meta name="description" content="Cómo Mixly recopila, usa y protege tus datos.">
+<link rel="stylesheet" href="../assets/legal.css">
+<link rel="alternate" hreflang="en" href="../privacy.html">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <span class="brand">Mixly</span>
+  <nav><a href="../es/privacidad.html" aria-current="page">Privacidad</a><a href="../es/terminos.html">Términos</a><a href="../es/eliminar-cuenta.html">Eliminar cuenta</a><a class="lang" href="../privacy.html" lang="en">English</a></nav>
+</div></header>
+<main><article class="wrap sheet">
+<p class="eyebrow">Legal</p>
+<h1>Aviso de privacidad</h1>
+<p class="meta">Vigente desde el 23 de noviembre de 2026 · Responsable: Alejandro Reynoso Gamez (Toshi Labs), México · Contacto: <a href="mailto:toshicompany88@gmail.com">toshicompany88@gmail.com</a></p>
+
+<p>Mixly te ayuda a descubrir cócteles con lo que tienes en casa. Este aviso explica qué datos usa la app, para qué y cómo puedes eliminarlos. No vendemos tus datos y la app no tiene publicidad.</p>
+
+<h2>Datos que recopilamos</h2>
+<div class="table-scroll"><table>
+<tr><th>Dato</th><th>Para qué</th><th>Dónde se guarda</th></tr>
+<tr><td>Correo electrónico y contraseña</td><td>Crear tu cuenta e iniciar sesión</td><td>Supabase Auth (la contraseña se guarda cifrada con hash)</td></tr>
+<tr><td>Si entras con Google: tu correo, nombre y foto de perfil de Google</td><td>Crear tu cuenta sin contraseña y mostrar tu perfil</td><td>Supabase Auth. Google no nos da acceso a tus contactos ni a otros datos</td></tr>
+<tr><td>Nombre y foto de perfil (opcional)</td><td>Mostrarlos en tu perfil</td><td>Base de datos y almacenamiento privado (Supabase); solo tu cuenta puede ver tu foto</td></tr>
+<tr><td>Favoritos, calificaciones, cócteles preparados, Mi barra e historial de búsqueda</td><td>Guardar tu actividad y personalizar tus resultados</td><td>Base de datos, privada por cuenta</td></tr>
+<tr><td>Preferencias: idioma, apariencia y notificaciones</td><td>Respetar cómo quieres usar la app</td><td>Base de datos y tu teléfono</td></tr>
+<tr><td>Identificador de instalación de Firebase, plataforma e idioma</td><td>Enviarte la notificación de las recetas de la semana, si la activas</td><td>Base de datos de Mixly y Firebase Cloud Messaging (Google)</td></tr>
+<tr><td>Contadores de uso de IA y eventos de seguridad (fecha, tipo y resultado)</td><td>Aplicar los límites diarios de búsqueda con IA y proteger tu cuenta contra abusos</td><td>Base de datos. Se borran solos: los contadores a los 90 días y los eventos de seguridad a los 180 días</td></tr>
+</table></div>
+<p>No usamos publicidad, analítica de uso, informes de fallos ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones) e Inicio de sesión con Google (solo si lo eliges).</p>
+
+<h2>Búsqueda con IA</h2>
+<p>Cuando buscas un cóctel, primero buscamos en el catálogo de Mixly. Si no hay suficientes resultados, nuestro servidor envía a <strong>Google Gemini</strong> solo tus criterios de búsqueda: ingredientes, licores, utensilios, sabores e idioma. <strong>No se envían tu nombre, tu correo, tu foto ni tu ubicación.</strong> Las recetas que genera la IA se revisan automáticamente y pueden agregarse al catálogo público de Mixly sin ningún dato tuyo. Las recetas de la IA son sugerencias y pueden tener errores.</p>
+
+<h2>Con quién compartimos datos</h2>
+<ul>
+<li><strong>Supabase</strong>: base de datos, inicio de sesión y almacenamiento de fotos de perfil (encargado).</li>
+<li><strong>Google (Gemini API)</strong>: solo los criterios de una búsqueda, para generar recetas.</li>
+<li><strong>Google (Firebase Cloud Messaging)</strong>: entrega de notificaciones, si las activas.</li>
+<li><strong>Google (Inicio de sesión con Google)</strong>: solo si lo eliges.</li>
+<li><strong>Google (Gmail)</strong>: envía los correos de confirmación, recuperación de contraseña y avisos de seguridad de tu cuenta.</li>
+</ul>
+<p>Estos proveedores tratan los datos en Estados Unidos. Estas transferencias son necesarias para darte el servicio y no requieren tu consentimiento adicional. No vendemos tus datos ni los compartimos con fines publicitarios.</p>
+
+<h2>Cuánto tiempo los guardamos</h2>
+<p>Mientras tu cuenta exista. Al eliminar tu cuenta borramos de inmediato tu perfil, tu foto y toda tu actividad. Los registros técnicos de búsquedas con IA y de seguridad quedan sin ningún vínculo con tu cuenta y se borran en los plazos de arriba. Las copias de seguridad cifradas pueden conservar una copia hasta 6 meses antes de sobrescribirse.</p>
+
+<h2>Tus derechos ARCO y cómo eliminar tu cuenta</h2>
+<ul>
+<li><strong>Desde la app:</strong> Perfil → Eliminar cuenta. Se borran para siempre tu cuenta y todos tus datos.</li>
+<li><strong>Sin la app:</strong> sigue los pasos de <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</li>
+<li>Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición (ARCO), o revocar tu consentimiento, escribiendo a <a href="mailto:toshicompany88@gmail.com">toshicompany88@gmail.com</a> desde el correo de tu cuenta, con tu nombre y lo que solicitas. Respondemos en un máximo de 20 días hábiles.</li>
+</ul>
+
+<h2>Seguridad</h2>
+<p>Las conexiones están cifradas (HTTPS). Cada cuenta solo puede leer sus propios datos (seguridad a nivel de fila). Tu sesión se guarda cifrada en tu teléfono y no se incluye en las copias de seguridad de Android. Las claves de los servicios de IA nunca están dentro de la app.</p>
+
+<h2>Mayores de edad</h2>
+<p>Mixly contiene recetas con alcohol y es solo para personas mayores de 18 años o de la edad legal para beber en su país, si es mayor. No recopilamos a sabiendas datos de menores de edad.</p>
+
+<h2>Cambios</h2>
+<p>Si cambiamos este aviso actualizaremos la fecha de arriba y te avisaremos en la app cuando el cambio sea importante.</p>
+</article></main>
+<footer class="site"><div class="wrap">
+  <span>Hecho por Toshi Labs · México</span>
+  <a href="mailto:toshicompany88@gmail.com">toshicompany88@gmail.com</a>
+</div></footer>
+</body>
+</html>
