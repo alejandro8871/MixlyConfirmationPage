@@ -34,12 +34,12 @@
 <tr><td>Recipe reports: the recipe, the reason you chose and the details you write (optional)</td><td>Review recipes that may be offensive, unsafe or wrong, and hide them while we check them</td><td>Database, linked to your account. Only Mixly administrators can read reports</td></tr>
 <tr><td>Firebase installation ID, platform and language</td><td>Send the weekly recipes notification, if you turn it on</td><td>Mixly database and Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>AI usage counters and security events (date, type and outcome)</td><td>Apply daily AI search limits and protect your account from abuse</td><td>Database. Deleted automatically: counters after 90 days and security events after 180 days</td></tr>
-<tr><td>Crash diagnostics: device model, Android version, app version, the screen in use and technical error details</td><td>Detect and fix crashes and unexpected failures</td><td>Firebase Crashlytics (Google). Kept for up to 90 days</td></tr>
+<tr><td>Crash diagnostics: device model, operating system version (Android or iOS), app version, the screen in use and technical error details</td><td>Detect and fix crashes and unexpected failures</td><td>Firebase Crashlytics (Google). Kept for up to 90 days</td></tr>
 </table></div>
 <p>We use no advertising, usage analytics or tracking. Besides Supabase, the only third-party SDKs in the app are Firebase Cloud Messaging (notifications), Firebase Crashlytics (crash diagnostics) and Sign in with Google (only if you choose it).</p>
 
 <h2>Crash diagnostics</h2>
-<p>We use <strong>Firebase Crashlytics</strong> (Google) to detect and fix app failures. When the app crashes or an operation fails unexpectedly, it sends a report with the device model, Android version, app version, the screen in use and technical error details. <strong>These reports do not include your name, email, password or the recipes you save.</strong> They are linked to a random installation identifier, not to your Mixly account, and are kept for up to 90 days.</p>
+<p>We use <strong>Firebase Crashlytics</strong> (Google) to detect and fix app failures. When the app crashes or an operation fails unexpectedly, it sends a report with the device model, operating system version (Android or iOS), app version, the screen in use and technical error details. <strong>These reports do not include your name, email, password or the recipes you save.</strong> They are linked to a random installation identifier, not to your Mixly account, and are kept for up to 90 days.</p>
 
 <h2>AI search</h2>
 <p><strong>We only use AI if you allow it.</strong> Before your first search the app asks whether Mixly may create recipes with Google Gemini. If you decline, we search only the Mixly catalog and nothing is sent to Gemini. You can change your answer anytime in Profile → AI recipes; we keep your answer and the date you gave it.</p>
@@ -67,7 +67,7 @@
 </ul>
 
 <h2>Security</h2>
-<p>Connections are encrypted (HTTPS). Each account can read only its own data (row-level security). Your session is stored encrypted on your phone and excluded from Android backups. AI service keys are never inside the app.</p>
+<p>Connections are encrypted (HTTPS). Each account can read only its own data (row-level security). Your session is stored encrypted on your phone: on Android it is excluded from backups, and on iPhone and iPad it is kept in the Keychain. AI service keys are never inside the app.</p>
 
 <h2>Adults only</h2>
 <p>Mixly contains alcoholic recipes and is only for people 18 or older, or of legal drinking age in their country if that is higher. We do not knowingly collect data from minors.</p>

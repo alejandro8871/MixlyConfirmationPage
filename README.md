@@ -1,6 +1,6 @@
 # Mixly public pages
 
-Static pages for the Mixly Android application, published with GitHub Pages:
+Static pages for the Mixly Android and iOS apps, published with GitHub Pages:
 
 - Email confirmation and password recovery landing pages.
 - Privacy policy, terms of use and account deletion, in English and Spanish.
