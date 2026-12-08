@@ -34,12 +34,12 @@
 <tr><td>Reportes de recetas: la receta, el motivo que elegiste y los detalles que escribas (opcional)</td><td>Revisar recetas que puedan ser ofensivas, peligrosas o incorrectas, y ocultarlas mientras las revisamos</td><td>Base de datos, vinculados a tu cuenta. Solo los administradores de Mixly pueden leer los reportes</td></tr>
 <tr><td>Identificador de instalación de Firebase, plataforma e idioma</td><td>Enviarte la notificación de las recetas de la semana, si la activas</td><td>Base de datos de Mixly y Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>Contadores de uso de IA y eventos de seguridad (fecha, tipo y resultado)</td><td>Aplicar los límites diarios de búsqueda con IA y proteger tu cuenta contra abusos</td><td>Base de datos. Se borran solos: los contadores a los 90 días y los eventos de seguridad a los 180 días</td></tr>
-<tr><td>Diagnóstico de fallos: modelo del dispositivo, versión de Android, versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
+<tr><td>Diagnóstico de fallos: modelo del dispositivo, versión del sistema operativo (Android o iOS), versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
 </table></div>
 <p>No usamos publicidad, analítica de uso ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones), Firebase Crashlytics (diagnóstico de fallos) e Inicio de sesión con Google (solo si lo eliges).</p>
 
 <h2>Diagnóstico de fallos</h2>
-<p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión de Android, la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
+<p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión del sistema operativo (Android o iOS), la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
 
 <h2>Búsqueda con IA</h2>
 <p><strong>Solo usamos IA si tú lo permites.</strong> Antes de tu primera búsqueda, la app te pregunta si Mixly puede crear recetas con Google Gemini. Si no aceptas, buscamos solo en el catálogo de Mixly y no se envía nada a Gemini. Puedes cambiar tu respuesta cuando quieras en Perfil → Recetas con IA; guardamos tu respuesta y la fecha en que la diste.</p>
@@ -67,7 +67,7 @@
 </ul>
 
 <h2>Seguridad</h2>
-<p>Las conexiones están cifradas (HTTPS). Cada cuenta solo puede leer sus propios datos (seguridad a nivel de fila). Tu sesión se guarda cifrada en tu teléfono y no se incluye en las copias de seguridad de Android. Las claves de los servicios de IA nunca están dentro de la app.</p>
+<p>Las conexiones están cifradas (HTTPS). Cada cuenta solo puede leer sus propios datos (seguridad a nivel de fila). Tu sesión se guarda cifrada en tu teléfono: en Android no se incluye en las copias de seguridad y en iPhone y iPad se guarda en el Llavero (Keychain). Las claves de los servicios de IA nunca están dentro de la app.</p>
 
 <h2>Mayores de edad</h2>
 <p>Mixly contiene recetas con alcohol y es solo para personas mayores de 18 años o de la edad legal para beber en su país, si es mayor. No recopilamos a sabiendas datos de menores de edad.</p>
