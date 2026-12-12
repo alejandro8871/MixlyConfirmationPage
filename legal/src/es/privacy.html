@@ -17,13 +17,13 @@
 <tr><td>Reportes de recetas: la receta, el motivo que elegiste y los detalles que escribas (opcional)</td><td>Revisar recetas que puedan ser ofensivas, peligrosas o incorrectas, y ocultarlas mientras las revisamos</td><td>Base de datos, vinculados a tu cuenta. Solo los administradores de Mixly pueden leer los reportes</td></tr>
 <tr><td>Identificador de instalación de Firebase, plataforma e idioma</td><td>Enviarte la notificación de las recetas de la semana, si la activas</td><td>Base de datos de Mixly y Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>Contadores de uso de IA y eventos de seguridad (fecha, tipo y resultado)</td><td>Aplicar los límites diarios de búsqueda con IA y proteger tu cuenta contra abusos</td><td>Base de datos. Se borran solos: los contadores a los 90 días y los eventos de seguridad a los 180 días</td></tr>
-<tr><td>Diagnóstico de fallos: modelo del dispositivo, versión de Android, versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
+<tr><td>Diagnóstico de fallos: modelo del dispositivo, versión del sistema operativo (Android o iOS), versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
 <tr><td>Eventos de uso de la app: pantallas que abres, pasos de la búsqueda (cuántas opciones elegiste, no cuáles), cuántos resultados salieron y cuánto tardó, errores, recetas que abres y favoritos que cambias, con la versión de la app</td><td>Encontrar y corregir problemas, como una búsqueda que no da resultados o un botón que no responde</td><td>Base de datos de Mixly (Supabase), ligados a tu cuenta. Solo los administradores de Mixly pueden leerlos. Se borran a los 90 días</td></tr>
 </table></div>
 <p>No usamos publicidad, analítica de terceros ni rastreo, y nunca usamos tu actividad para anuncios. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones), Firebase Crashlytics (diagnóstico de fallos) e Inicio de sesión con Google (solo si lo eliges).</p>
 
 <h2>Diagnóstico de fallos</h2>
-<p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión de Android, la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
+<p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión del sistema operativo (Android o iOS), la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
 
 <h2>Eventos de uso de la app</h2>
 <p>Para encontrar y corregir problemas, la app registra lo que pasa mientras la usas: las pantallas que abres, cada paso de una búsqueda (cuántos licores, ingredientes, utensilios y sabores elegiste, no cuáles), cuántos resultados dio una búsqueda y cuánto tardó, los errores, y las recetas que abres o agregas a favoritos. <strong>Estos eventos nunca incluyen tu correo, nombre, contraseña ni nada de lo que escribes.</strong> Se guardan en la base de datos de Mixly ligados a tu cuenta, solo los administradores de Mixly pueden leerlos, no se comparten con nadie y se borran automáticamente a los 90 días o de inmediato si eliminas tu cuenta.</p>
@@ -54,7 +54,7 @@
 </ul>
 
 <h2>Seguridad</h2>
-<p>Las conexiones están cifradas (HTTPS). Cada cuenta solo puede leer sus propios datos (seguridad a nivel de fila). Tu sesión se guarda cifrada en tu teléfono y no se incluye en las copias de seguridad de Android. Las claves de los servicios de IA nunca están dentro de la app.</p>
+<p>Las conexiones están cifradas (HTTPS). Cada cuenta solo puede leer sus propios datos (seguridad a nivel de fila). Tu sesión se guarda cifrada en tu teléfono: en Android no se incluye en las copias de seguridad y en iPhone y iPad se guarda en el Llavero (Keychain). Las claves de los servicios de IA nunca están dentro de la app.</p>
 
 <h2>Mayores de edad</h2>
 <p>Mixly contiene recetas con alcohol y es solo para personas mayores de 18 años o de la edad legal para beber en su país, si es mayor. No recopilamos a sabiendas datos de menores de edad.</p>
