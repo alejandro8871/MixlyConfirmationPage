@@ -1,7 +1,7 @@
 <!-- Privacy policy | How Mixly collects, uses and protects your data. -->
 <p class="eyebrow">Legal</p>
 <h1>Privacy policy</h1>
-<p class="meta">Effective December 7, 2026 · Controller: Alejandro Reynoso Gamez (Toshi Labs), Mexico · Contact: <a href="mailto:{SUPPORT}">{SUPPORT}</a></p>
+<p class="meta">Effective December 12, 2026 · Controller: Alejandro Reynoso Gamez (Toshi Labs), Mexico · Contact: <a href="mailto:{SUPPORT}">{SUPPORT}</a></p>
 
 <p>Mixly helps you discover cocktails with what you have at home. This policy explains what data the app uses, why, and how you can delete it. We do not sell your data and the app has no ads.</p>
 
@@ -18,11 +18,15 @@
 <tr><td>Firebase installation ID, platform and language</td><td>Send the weekly recipes notification, if you turn it on</td><td>Mixly database and Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>AI usage counters and security events (date, type and outcome)</td><td>Apply daily AI search limits and protect your account from abuse</td><td>Database. Deleted automatically: counters after 90 days and security events after 180 days</td></tr>
 <tr><td>Crash diagnostics: device model, operating system version (Android or iOS), app version, the screen in use and technical error details</td><td>Detect and fix crashes and unexpected failures</td><td>Firebase Crashlytics (Google). Kept for up to 90 days</td></tr>
+<tr><td>App usage events: screens you open, search steps (how many options you picked, not which), search results count and time, errors, recipes you open and favorites you change, with the app version</td><td>Find and fix problems, such as a search that returns nothing or a button that does not respond</td><td>Mixly database (Supabase), linked to your account. Only Mixly administrators can read them. Deleted after 90 days</td></tr>
 </table></div>
-<p>We use no advertising, usage analytics or tracking. Besides Supabase, the only third-party SDKs in the app are Firebase Cloud Messaging (notifications), Firebase Crashlytics (crash diagnostics) and Sign in with Google (only if you choose it).</p>
+<p>We use no advertising, third-party analytics or tracking, and we never use your activity for ads. Besides Supabase, the only third-party SDKs in the app are Firebase Cloud Messaging (notifications), Firebase Crashlytics (crash diagnostics) and Sign in with Google (only if you choose it).</p>
 
 <h2>Crash diagnostics</h2>
 <p>We use <strong>Firebase Crashlytics</strong> (Google) to detect and fix app failures. When the app crashes or an operation fails unexpectedly, it sends a report with the device model, operating system version (Android or iOS), app version, the screen in use and technical error details. <strong>These reports do not include your name, email, password or the recipes you save.</strong> They are linked to a random installation identifier, not to your Mixly account, and are kept for up to 90 days.</p>
+
+<h2>App usage events</h2>
+<p>To find and fix problems, the app records what happens while you use it: the screens you open, each step of a search (how many spirits, ingredients, tools and flavors you picked, not which ones), how many results a search returned and how long it took, errors, and the recipes you open or add to favorites. <strong>These events never include your email, name, password or anything you type.</strong> They are stored in the Mixly database linked to your account, only Mixly administrators can read them, they are not shared with anyone, and they are deleted automatically after 90 days or immediately when you delete your account.</p>
 
 <h2>AI search</h2>
 <p><strong>We only use AI if you allow it.</strong> Before your first search the app asks whether Mixly may create recipes with Google Gemini. If you decline, we search only the Mixly catalog and nothing is sent to Gemini. You can change your answer anytime in Profile → AI recipes; we keep your answer and the date you gave it.</p>

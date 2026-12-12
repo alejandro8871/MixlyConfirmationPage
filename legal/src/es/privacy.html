@@ -1,7 +1,7 @@
 <!-- Aviso de privacidad | Cómo Mixly recopila, usa y protege tus datos. -->
 <p class="eyebrow">Legal</p>
 <h1>Aviso de privacidad</h1>
-<p class="meta">Vigente desde el 7 de diciembre de 2026 · Responsable: Alejandro Reynoso Gamez (Toshi Labs), México · Contacto: <a href="mailto:{SUPPORT}">{SUPPORT}</a></p>
+<p class="meta">Vigente desde el 12 de diciembre de 2026 · Responsable: Alejandro Reynoso Gamez (Toshi Labs), México · Contacto: <a href="mailto:{SUPPORT}">{SUPPORT}</a></p>
 
 <p>Mixly te ayuda a descubrir cócteles con lo que tienes en casa. Este aviso explica qué datos usa la app, para qué y cómo puedes eliminarlos. No vendemos tus datos y la app no tiene publicidad.</p>
 
@@ -18,11 +18,15 @@
 <tr><td>Identificador de instalación de Firebase, plataforma e idioma</td><td>Enviarte la notificación de las recetas de la semana, si la activas</td><td>Base de datos de Mixly y Firebase Cloud Messaging (Google)</td></tr>
 <tr><td>Contadores de uso de IA y eventos de seguridad (fecha, tipo y resultado)</td><td>Aplicar los límites diarios de búsqueda con IA y proteger tu cuenta contra abusos</td><td>Base de datos. Se borran solos: los contadores a los 90 días y los eventos de seguridad a los 180 días</td></tr>
 <tr><td>Diagnóstico de fallos: modelo del dispositivo, versión del sistema operativo (Android o iOS), versión de la app, la pantalla en uso y detalles técnicos del error</td><td>Detectar y corregir cierres y fallos inesperados</td><td>Firebase Crashlytics (Google). Se conservan hasta 90 días</td></tr>
+<tr><td>Eventos de uso de la app: pantallas que abres, pasos de la búsqueda (cuántas opciones elegiste, no cuáles), cuántos resultados salieron y cuánto tardó, errores, recetas que abres y favoritos que cambias, con la versión de la app</td><td>Encontrar y corregir problemas, como una búsqueda que no da resultados o un botón que no responde</td><td>Base de datos de Mixly (Supabase), ligados a tu cuenta. Solo los administradores de Mixly pueden leerlos. Se borran a los 90 días</td></tr>
 </table></div>
-<p>No usamos publicidad, analítica de uso ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones), Firebase Crashlytics (diagnóstico de fallos) e Inicio de sesión con Google (solo si lo eliges).</p>
+<p>No usamos publicidad, analítica de terceros ni rastreo, y nunca usamos tu actividad para anuncios. Además de Supabase, los únicos SDK de terceros en la app son Firebase Cloud Messaging (notificaciones), Firebase Crashlytics (diagnóstico de fallos) e Inicio de sesión con Google (solo si lo eliges).</p>
 
 <h2>Diagnóstico de fallos</h2>
 <p>Usamos <strong>Firebase Crashlytics</strong> (Google) para detectar y corregir fallos de la app. Cuando la app se cierra o una operación falla de forma inesperada, envía un reporte con el modelo del dispositivo, la versión del sistema operativo (Android o iOS), la versión de la app, la pantalla en uso y detalles técnicos del error. <strong>Estos reportes no incluyen tu nombre, tu correo, tu contraseña ni las recetas que guardas.</strong> Se vinculan a un identificador aleatorio de instalación, no a tu cuenta de Mixly, y se conservan hasta 90 días.</p>
+
+<h2>Eventos de uso de la app</h2>
+<p>Para encontrar y corregir problemas, la app registra lo que pasa mientras la usas: las pantallas que abres, cada paso de una búsqueda (cuántos licores, ingredientes, utensilios y sabores elegiste, no cuáles), cuántos resultados dio una búsqueda y cuánto tardó, los errores, y las recetas que abres o agregas a favoritos. <strong>Estos eventos nunca incluyen tu correo, nombre, contraseña ni nada de lo que escribes.</strong> Se guardan en la base de datos de Mixly ligados a tu cuenta, solo los administradores de Mixly pueden leerlos, no se comparten con nadie y se borran automáticamente a los 90 días o de inmediato si eliminas tu cuenta.</p>
 
 <h2>Búsqueda con IA</h2>
 <p><strong>Solo usamos IA si tú lo permites.</strong> Antes de tu primera búsqueda, la app te pregunta si Mixly puede crear recetas con Google Gemini. Si no aceptas, buscamos solo en el catálogo de Mixly y no se envía nada a Gemini. Puedes cambiar tu respuesta cuando quieras en Perfil → Recetas con IA; guardamos tu respuesta y la fecha en que la diste.</p>
