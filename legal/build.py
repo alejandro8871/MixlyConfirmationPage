@@ -21,7 +21,7 @@ NAV = {
     "es": [("privacy", "Privacidad"), ("terms", "Términos"), ("delete", "Eliminar cuenta")],
 }
 SWITCH = {"en": ("es", "Español"), "es": ("en", "English")}
-FOOT = {"en": "Made by Toshi Labs · Mexico", "es": "Hecho por Toshi Labs · México"}
+FOOT = {"en": "Made by Toshi Company · Mexico", "es": "Hecho por Toshi Company · México"}
 
 
 def rel(from_path: str, to_path: str) -> str:
