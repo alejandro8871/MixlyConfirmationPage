@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://pjdebbqsehhpdsljnhcb.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Mixly · Recipe</title>
+  <link rel="stylesheet" href="assets/legal.css">
+  <script src="recipe.js" type="module"></script>
+</head>
+<body>
+  <header class="site"><div class="wrap"><span class="brand">Mixly</span><nav><a id="language-toggle" href="recipe.html?lang=es">Español</a></nav></div></header>
+  <main class="wrap">
+    <article class="sheet wrap">
+      <p class="eyebrow" id="eyebrow">Shared recipe</p>
+      <h1 id="name">Mixly</h1>
+      <p id="status" role="status" aria-live="polite">Loading recipe…</p>
+      <div id="content" hidden>
+        <p id="description" class="lede"></p>
+        <p id="meta" class="meta"></p>
+        <section aria-labelledby="allergy-heading">
+          <h2 id="allergy-heading">Allergen advisory</h2>
+          <p id="allergy-detected"></p>
+          <p id="allergy-possible"></p>
+          <p id="allergy-note"></p>
+        </section>
+        <h2 id="ingredients-heading">Ingredients</h2>
+        <ul id="ingredients"></ul>
+        <h2 id="preparation-heading">Preparation</h2>
+        <ol id="steps"></ol>
+        <section id="garnish-section" hidden><h2 id="garnish-heading">Final touch</h2><p id="garnish"></p></section>
+        <section id="tools-section" hidden><h2 id="tools-heading">Tools</h2><ul id="tools"></ul></section>
+        <p id="safety-note" class="meta"></p>
+      </div>
+      <p><a id="download" href="https://play.google.com/store/apps/details?id=com.toshi.mixly" rel="noreferrer">Get Mixly on Android</a></p>
+    </article>
+  </main>
+  <footer class="site"><div class="wrap">Mixly · Toshi Labs</div></footer>
+</body>
+</html>
